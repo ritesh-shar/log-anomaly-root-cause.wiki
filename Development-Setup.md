@@ -71,7 +71,3 @@ Check the [[Actions page](https://github.com/ritesh-shar/log-anomaly-root-cause/
 - **Dependencies fail to install:** Confirm your virtual environment is active and inspect the installation error.
 - **Tests fail:** Run `python -m pytest -q` locally and review the failure details.
 - **CI fails:** Open the failed workflow run and inspect the step logs.
-
-## Current Limitations
-
-This setup currently provides a minimal FastAPI application and automated quality checks. Telemetry generation, anomaly detection, root-cause analysis, and database persistence are planned features and are not yet implemented.
